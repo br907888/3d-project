@@ -1,7 +1,7 @@
 # The Starchild by Brock Adams
 
 ## Project Description
-An interactive visual novel experience developed using p5.js. The experience blends a dating simulator with fish characters. Users romance the fish through interactive dialogue options, with a minigame at the end The experience's art is sourced using public domain images.
+A 3-D experiment made using A-frame in p5.js. To emphasize the scale and depth of the quote in the project, I wanted to create a dynamic, 3-D environment that captured the user with its sense of scope.
 ## How to Run on Windows 11
 ### (ONLINE USE)
 1. On the 3d-project repository, click **github-pages** under **Deployments** on the right side of the page.
